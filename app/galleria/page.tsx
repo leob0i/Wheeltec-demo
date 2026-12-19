@@ -58,7 +58,7 @@ function GalleryGrid({ images }: { images: typeof grid1 }) {
             alt={img.alt}
             fill
             sizes="(max-width: 768px) 50vw, 25vw"
-            className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+            className="object-cover transition-transform duration-700 ease-out-quint group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-background/30 group-hover:bg-background/5 transition-colors duration-500" />
         </div>
@@ -194,7 +194,7 @@ export default function GalleriaPage() {
                 style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }}
               >
                 <span className="relative z-10">Ota yhteyttä</span>
-                <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]" />
+                <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint" />
               </a>
               <a
                 href="/"

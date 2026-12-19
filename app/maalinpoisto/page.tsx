@@ -154,7 +154,7 @@ function HeroSection() {
                 Miten maali poistetaan?
               </span>
               <span
-                className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint"
                 style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }}
               />
             </a>

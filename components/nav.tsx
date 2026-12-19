@@ -135,7 +135,7 @@ export function Nav() {
             style={{ ...d(350), background: "linear-gradient(90deg, #00F5C8, #009DFF)" }}
           >
             <span className="relative z-10">Ota Yhteyttä</span>
-            <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]" />
+            <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint" />
           </a>
           <button
             onClick={() => setMenuOpen(!menuOpen)}

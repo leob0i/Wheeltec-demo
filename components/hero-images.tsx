@@ -3,7 +3,17 @@
 import React, { useEffect, useRef, useState } from "react"
 import Image from "next/image"
 
-const images = [
+type HeroImage = {
+  src: string
+  alt: string
+  label: string
+  /** Optional second line rendered under the label. */
+  labelLine2?: string
+  aspect: string
+  href: string
+}
+
+const images: HeroImage[] = [
   {
     src: "/images/kiilloitus.jpeg",
     alt: "Kiiltävä tärykiillotettu vanne lähikuvassa",
@@ -76,14 +86,14 @@ export function HeroImages() {
     <section id="palvelut" ref={sectionRef} className="relative bg-background overflow-hidden">
       {/* Top accent line */}
       <div
-        className="absolute top-0 left-0 h-[2px] bg-accent transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+        className="absolute top-0 left-0 h-[2px] bg-accent transition-all duration-1200 ease-out-expo"
         style={{ width: isVisible ? "100%" : "0%" }}
       />
 
       {/* Section label */}
       <div className="px-4 md:px-8 lg:px-12 pt-6 md:pt-16 pb-3 md:pb-8 max-w-[1400px] mx-auto w-full">
         <div
-          className="flex items-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]"
+          className="flex items-center transition-all duration-700 ease-out-expo"
           style={{
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? "translateX(0)" : "translateX(-30px)",
@@ -217,7 +227,7 @@ function DesktopCard({ img }: { img: (typeof images)[0] }) {
         src={img.src}
         alt={img.alt}
         fill
-        className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+        className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-105"
       />
 
       {/* Dark gradient for depth */}
@@ -227,7 +237,7 @@ function DesktopCard({ img }: { img: (typeof images)[0] }) {
       <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-500" />
 
       {/* Accent bar bottom (hover) */}
-      <div className="absolute bottom-0 left-0 w-full h-[3px] bg-accent origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] z-10" />
+      <div className="absolute bottom-0 left-0 w-full h-[3px] bg-accent origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out-expo z-10" />
 
       {/* Corner accents (hover) */}
       <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-accent/0 group-hover:border-accent transition-colors duration-300" />
@@ -274,7 +284,7 @@ function MobileCard({
 }) {
   return (
     <div
-      className="transition-all duration-[600ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+      className="transition-all duration-600 ease-out-expo"
       style={{
         opacity: isVisible ? 1 : 0,
         transform: isVisible ? "translateY(0)" : "translateY(30px)",

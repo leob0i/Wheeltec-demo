@@ -67,6 +67,17 @@ const config: Config = {
         mono: ['var(--font-jetbrains)', 'monospace'],
         serif: ['var(--font-cormorant)', 'serif'],
       },
+      // Use these named values, not arbitrary bracket values, for ease and duration:
+      // tailwindcss-animate registers the same utility names, so bracket values are
+      // ambiguous and Tailwind silently drops them. Named values avoid the ambiguity.
+      transitionDuration: {
+        '600': '600ms',
+        '1200': '1200ms',
+      },
+      transitionTimingFunction: {
+        'out-expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'out-quint': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',

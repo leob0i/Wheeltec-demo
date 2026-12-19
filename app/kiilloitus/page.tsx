@@ -179,7 +179,7 @@ function HeroSection() {
                 Katso hinnat
               </span>
               <span
-                className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint"
                 style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }}
               />
             </a>
@@ -262,7 +262,7 @@ function WhatIsSection() {
                   src={palvelut[0].img}
                   alt={palvelut[0].nimi}
                   fill
-                  className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                  className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out-quint"
                 />
               </div>
               <div className="p-6 border-t border-foreground/[0.08]">
@@ -350,7 +350,7 @@ function ServicesSection() {
                   src={p.img}
                   alt={p.nimi}
                   fill
-                  className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                  className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out-quint"
                 />
                 <div className="absolute inset-0 bg-background/10 group-hover:bg-transparent transition-colors duration-500" />
               </div>

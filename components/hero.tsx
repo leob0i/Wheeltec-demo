@@ -128,7 +128,7 @@ export function Hero() {
               className="group relative font-mono text-[11px] sm:text-[9px] md:text-[11px] bg-foreground text-background px-3 sm:px-5 md:px-6 py-2 md:py-3 tracking-[0.12em] md:tracking-[0.2em] uppercase overflow-hidden min-h-[36px] md:min-h-[44px] flex items-center"
             >
               <span className="relative z-10 group-hover:text-background transition-colors duration-300">Soita</span>
-              <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]" style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }} />
+              <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint" style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }} />
             </a>
             <a
               href="/galleria"
@@ -136,7 +136,7 @@ export function Hero() {
               style={{ background: "linear-gradient(90deg, #00F5C8, #009DFF)" }}
             >
               <span className="relative z-10">Katso töitämme</span>
-              <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]" />
+              <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out-quint" />
             </a>
             <a
               href="#hinnasto"
